@@ -1,0 +1,21 @@
+id,condition,lighting,angle,background,source_row,gray_mean,dark_fraction,default,default_error,sensitive,sensitive_error,strict,strict_error
+front-00,front,even,near frontal,uniform weave,0,133.04,0.2507,1,0.00405,1,0.00607,1,0.00484
+front-08,front,even,near frontal,uniform weave,8,132.13,0.2513,1,0.00695,1,0.00582,1,0.00695
+front-24,front,even,near frontal,plain,24,166.58,0.0022,1,0.00402,1,0.00315,1,0.00487
+front-28,front,even,mild tilt,plain,28,163.7,0.0013,0,0.03867,1,0.00405,0,0.03895
+front-32,front,even,mild tilt,plain,32,166.1,0.0019,1,0.00348,1,0.00569,0,0.05836
+shadow-03,shadow,cast shadow,near frontal,uniform weave,3,114.22,0.2198,1,0.00421,1,0.00421,1,0.00296
+shadow-11,shadow,cast shadow,near frontal,uniform weave,11,117.78,0.2441,1,0.02388,1,0.02351,1,0.0228
+shadow-18,shadow,cast shadow,near frontal,table edge,18,148.95,0.1546,0,,0,,0,
+shadow-31,shadow,low light,mild tilt,plain,31,72.48,0.5118,0,0.3698,1,0.00761,0,0.38278
+shadow-35,shadow,low light with shadow,mild tilt,plain,35,82.41,0.3212,0,0.50189,1,0.00323,0,0.50189
+steep-01,steep,even,strong perspective,uniform weave,1,118.6,0.1793,1,0.01275,1,0.01275,1,0.01275
+steep-05,steep,even,strong perspective,uniform weave,5,126.18,0.1974,1,0.00493,1,0.00493,1,0.00493
+steep-09,steep,even,strong perspective,uniform weave,9,125.13,0.2353,1,0.00421,1,0.00401,1,0.00401
+steep-37,steep,reflections,strong perspective,other papers,37,159.61,0.172,0,0.03764,0,0.03911,0,0.03656
+steep-45,steep,reflections,strong perspective,table edge,45,133.79,0.1621,0,0.07445,0,0.07445,0,0.07445
+clutter-02,clutter,even,distant,cables and rug,2,112.09,0.0898,1,0.00146,1,0.01176,1,0.00146
+clutter-15,clutter,even,mild tilt,household objects,15,126.42,0.2422,1,0.00197,1,0.00303,1,0.00197
+clutter-19,clutter,even,mild tilt,household objects,19,128.64,0.2294,0,,1,0.00583,0,
+clutter-38,clutter,reflections,distant,other papers,38,127.41,0.227,1,0.00849,1,0.00818,0,
+clutter-42,clutter,reflections,distant,other papers,42,135.83,0.2111,1,0.01713,1,0.00636,0,
